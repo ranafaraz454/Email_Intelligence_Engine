@@ -1,0 +1,307 @@
+[2026-07-11 05:06:57] INFO | ========================================
+[2026-07-11 05:06:57] INFO | Email Intelligence Engine Started
+[2026-07-11 05:06:57] INFO | System Ready
+[2026-07-11 05:06:57] INFO | ========================================
+[2026-07-11 05:25:45] INFO | CSV Found : input\Data.csv
+[2026-07-11 05:25:45] INFO | Loading CSV...
+[2026-07-11 05:25:45] INFO | Rows : 47521
+[2026-07-11 05:25:46] INFO | Columns : 12
+[2026-07-11 05:25:46] INFO | All Required Columns Found
+[2026-07-11 05:25:46] INFO | Cleaning whitespace...
+[2026-07-11 05:25:46] INFO | Output Columns Added
+[2026-07-11 05:25:46] INFO |          Full Name First Name Last Name                     Title  ... Confidence Score Email Awesome Status Final Email Verification Source
+0   Martin Engster     Martin   Engster                     Owner  ...                                                                      
+1      David Berge      David     Berge                       CTO  ...                                                                      
+2  Wissam Keldaoui     Wissam  Keldaoui            Director of IT  ...                                                                      
+3        Alan Yang       Alan      Yang  Chief Technology Officer  ...                                                                      
+4     Austin Kline     Austin     Kline  Chief Technology Officer  ...                                                                      
+
+[5 rows x 24 columns]
+[2026-07-11 18:12:44] INFO | CSV Found : input\Data.csv
+[2026-07-11 18:12:44] INFO | Loading CSV...
+[2026-07-11 18:12:44] INFO | Rows : 47521
+[2026-07-11 18:12:44] INFO | Columns : 12
+[2026-07-11 18:12:44] INFO | All Required Columns Found
+[2026-07-11 18:12:44] INFO | Cleaning whitespace...
+[2026-07-11 18:12:44] INFO | Output Columns Added
+[2026-07-11 18:12:44] INFO |          Full Name First Name Last Name                     Title                      Company Name  ... Catch-All Confidence Score Email Awesome Status Final Email Verification Source
+0   Martin Engster     Martin   Engster                     Owner                      Engsta Rides  ...                                                                                
+1      David Berge      David     Berge                       CTO  Business Data Applications, Inc.  ...                                                                                
+2  Wissam Keldaoui     Wissam  Keldaoui            Director of IT            Nimbus Tech Consulting  ...                                                                                
+3        Alan Yang       Alan      Yang  Chief Technology Officer                         UW-Social  ...                                                                                
+4     Austin Kline     Austin     Kline  Chief Technology Officer                         flowty.io  ...                                                                                
+
+[5 rows x 24 columns]
+[2026-07-11 18:35:13] INFO | CSV Found : input\Data.csv
+[2026-07-11 18:35:13] INFO | Loading CSV...
+[2026-07-11 18:35:13] INFO | Rows : 47521
+[2026-07-11 18:35:13] INFO | Columns : 12
+[2026-07-11 18:35:13] INFO | All Required Columns Found
+[2026-07-11 18:35:13] INFO | Cleaning whitespace...
+[2026-07-11 18:35:14] INFO | Output Columns Added
+[2026-07-11 18:35:14] INFO | Total Records : 47521
+[2026-07-11 18:45:22] INFO | CSV Found : input\Data.csv
+[2026-07-11 18:45:22] INFO | Loading CSV...
+[2026-07-11 18:45:22] INFO | Rows : 47521
+[2026-07-11 18:45:22] INFO | Columns : 12
+[2026-07-11 18:45:22] INFO | All Required Columns Found
+[2026-07-11 18:45:22] INFO | Cleaning whitespace...
+[2026-07-11 18:45:22] INFO | Output Columns Added
+[2026-07-11 18:45:22] INFO | Total Records : 47521
+[2026-07-11 18:55:14] INFO | CSV Found : input\Data.csv
+[2026-07-11 18:55:14] INFO | Loading CSV...
+[2026-07-11 18:55:14] INFO | Rows : 47521
+[2026-07-11 18:55:14] INFO | Columns : 12
+[2026-07-11 18:55:14] INFO | All Required Columns Found
+[2026-07-11 18:55:14] INFO | Cleaning whitespace...
+[2026-07-11 18:55:15] INFO | Output Columns Added
+[2026-07-11 18:55:15] INFO | Extracting domains from Website column...
+[2026-07-11 18:55:19] INFO | Domains Extracted : 47521/47521
+[2026-07-11 18:55:19] INFO | Domain Extraction Completed
+[2026-07-11 18:55:19] INFO | Total Records : 47521
+[2026-07-11 19:56:31] INFO | ============================================================
+[2026-07-11 19:56:31] INFO | EMAIL INTELLIGENCE ENGINE STARTED
+[2026-07-11 19:56:31] INFO | ============================================================
+[2026-07-11 19:56:31] INFO | CSV Found : input\Data.csv
+[2026-07-11 19:56:31] INFO | Loading CSV...
+[2026-07-11 19:56:31] INFO | Rows : 47521
+[2026-07-11 19:56:31] INFO | Columns : 12
+[2026-07-11 19:56:31] INFO | All Required Columns Found
+[2026-07-11 19:56:31] INFO | Cleaning whitespace...
+[2026-07-11 19:56:31] INFO | Output Columns Added
+[2026-07-11 19:56:31] INFO | CSV Loaded Successfully
+[2026-07-11 19:56:31] INFO | Extracting domains from Website column...
+[2026-07-11 19:56:35] INFO | Domains Extracted : 47521/47521
+[2026-07-11 19:56:35] INFO | Domain Extraction Finished
+[2026-07-11 19:56:35] INFO | ============================================================
+[2026-07-11 19:56:35] INFO | PHASE 1 COMPLETED
+[2026-07-11 19:56:35] INFO | ============================================================
+[2026-07-11 20:13:31] INFO | ============================================================
+[2026-07-11 20:13:31] INFO | EMAIL INTELLIGENCE ENGINE STARTED
+[2026-07-11 20:13:31] INFO | ============================================================
+[2026-07-11 20:13:31] INFO | CSV Found : input\Data.csv
+[2026-07-11 20:13:31] INFO | Loading CSV...
+[2026-07-11 20:13:31] INFO | Rows : 47521
+[2026-07-11 20:13:31] INFO | Columns : 12
+[2026-07-11 20:13:31] INFO | All Required Columns Found
+[2026-07-11 20:13:31] INFO | Cleaning whitespace...
+[2026-07-11 20:13:32] INFO | Output Columns Added
+[2026-07-11 20:13:32] INFO | CSV Loaded Successfully
+[2026-07-11 20:13:32] INFO | Extracting domains from Website column...
+[2026-07-11 20:13:35] INFO | Domains Extracted : 47521/47521
+[2026-07-11 20:13:35] INFO | Domain Extraction Finished
+[2026-07-11 20:13:35] INFO | ============================================================
+[2026-07-11 20:13:35] INFO | PHASE 1 COMPLETED
+[2026-07-11 20:13:35] INFO | ============================================================
+[2026-07-13 19:33:15] INFO | Loaded 7 API Keys
+[2026-07-13 19:33:15] INFO | Verifying : fayyaz.ali@codingcops.com
+[2026-07-13 19:34:11] INFO | Loaded 7 API Keys
+[2026-07-13 19:34:11] INFO | Verifying : ahmad.naseem@codingcops.com
+[2026-07-13 19:35:28] INFO | Loaded 7 API Keys
+[2026-07-13 19:35:28] INFO | Verifying : taylor@ravenna.ai
+[2026-07-13 20:13:26] INFO | Loaded 7 API Keys
+[2026-07-13 20:13:26] INFO | Verifying : your_test_email@yourdomain.com
+[2026-07-13 20:14:15] INFO | Loaded 7 API Keys
+[2026-07-13 20:14:15] INFO | Verifying : your_test_email@yourdomain.com
+[2026-07-13 20:15:26] INFO | Loaded 7 API Keys
+[2026-07-13 20:15:26] INFO | Verifying : fayyaz.ali@codingcops.com
+[2026-07-13 20:34:36] INFO | CSV Found : input\Data.csv
+[2026-07-13 20:34:36] INFO | Loading CSV...
+[2026-07-13 20:34:36] INFO | Rows : 47521
+[2026-07-13 20:34:36] INFO | Columns : 12
+[2026-07-13 20:34:36] INFO | All Required Columns Found
+[2026-07-13 20:34:36] INFO | Cleaning whitespace...
+[2026-07-13 20:34:37] INFO | Output Columns Added
+[2026-07-13 20:34:37] INFO | Extracting domains from Website column...
+[2026-07-13 20:34:40] INFO | Domains Extracted : 47521/47521
+[2026-07-13 20:34:40] INFO | Checking MX Records...
+[2026-07-13 22:13:14] INFO | ============================================================
+[2026-07-13 22:13:14] INFO | EMAIL INTELLIGENCE ENGINE STARTED
+[2026-07-13 22:13:14] INFO | ============================================================
+[2026-07-13 22:13:14] INFO | CSV Found : input\Data.csv
+[2026-07-13 22:13:14] INFO | Loading CSV...
+[2026-07-13 22:13:14] INFO | Rows : 47521
+[2026-07-13 22:13:14] INFO | Columns : 12
+[2026-07-13 22:13:14] INFO | All Required Columns Found
+[2026-07-13 22:13:14] INFO | Cleaning whitespace...
+[2026-07-13 22:13:15] INFO | Output Columns Added
+[2026-07-13 22:13:15] INFO | CSV Loaded Successfully
+[2026-07-13 22:13:15] INFO | Extracting domains from Website column...
+[2026-07-13 22:13:21] INFO | Domains Extracted : 47521/47521
+[2026-07-13 22:13:21] INFO | Domain Extraction Finished
+[2026-07-13 22:13:21] INFO | MX Checking Started (47,503 unique domains)
+[2026-07-13 22:13:23] INFO | MX Progress | 602/47,503 | Success=460 | Failed=42 | Cached=0 | 218.0 domains/sec | ETA=215s
+[2026-07-13 22:13:23] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:13:25] INFO | MX Progress | 1,100/47,503 | Success=886 | Failed=114 | Cached=0 | 229.9 domains/sec | ETA=202s
+[2026-07-13 22:13:25] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:13:27] INFO | MX Progress | 1,600/47,503 | Success=1,288 | Failed=212 | Cached=0 | 233.3 domains/sec | ETA=197s
+[2026-07-13 22:13:27] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:13:30] INFO | MX Progress | 2,100/47,503 | Success=1,703 | Failed=297 | Cached=0 | 231.4 domains/sec | ETA=196s
+[2026-07-13 22:13:30] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:13:32] INFO | MX Progress | 2,600/47,503 | Success=2,135 | Failed=365 | Cached=0 | 227.5 domains/sec | ETA=197s
+[2026-07-13 22:13:32] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:13:35] INFO | MX Progress | 3,100/47,503 | Success=2,582 | Failed=418 | Cached=0 | 221.5 domains/sec | ETA=200s
+[2026-07-13 22:13:35] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:13:37] INFO | MX Progress | 3,600/47,503 | Success=3,016 | Failed=484 | Cached=0 | 219.3 domains/sec | ETA=200s
+[2026-07-13 22:13:37] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:13:39] INFO | MX Progress | 4,101/47,503 | Success=3,453 | Failed=548 | Cached=0 | 216.4 domains/sec | ETA=201s
+[2026-07-13 22:13:40] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:13:42] INFO | MX Progress | 4,600/47,503 | Success=3,896 | Failed=604 | Cached=0 | 215.4 domains/sec | ETA=199s
+[2026-07-13 22:13:42] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:13:44] INFO | MX Progress | 5,100/47,503 | Success=4,340 | Failed=660 | Cached=0 | 216.2 domains/sec | ETA=196s
+[2026-07-13 22:13:44] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:13:46] INFO | MX Progress | 5,600/47,503 | Success=4,799 | Failed=701 | Cached=0 | 216.5 domains/sec | ETA=194s
+[2026-07-13 22:13:46] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:13:49] INFO | MX Progress | 6,100/47,503 | Success=5,237 | Failed=763 | Cached=0 | 217.6 domains/sec | ETA=190s
+[2026-07-13 22:13:49] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:13:51] INFO | MX Progress | 6,600/47,503 | Success=5,690 | Failed=810 | Cached=0 | 217.6 domains/sec | ETA=188s
+[2026-07-13 22:13:51] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:13:53] INFO | MX Progress | 7,100/47,503 | Success=6,145 | Failed=855 | Cached=0 | 217.8 domains/sec | ETA=186s
+[2026-07-13 22:13:53] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:13:55] INFO | MX Progress | 7,600/47,503 | Success=6,589 | Failed=911 | Cached=0 | 218.4 domains/sec | ETA=183s
+[2026-07-13 22:13:55] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:13:57] INFO | MX Progress | 8,100/47,503 | Success=7,033 | Failed=967 | Cached=0 | 219.4 domains/sec | ETA=180s
+[2026-07-13 22:13:58] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:14:00] INFO | MX Progress | 8,600/47,503 | Success=7,482 | Failed=1,018 | Cached=0 | 220.0 domains/sec | ETA=177s
+[2026-07-13 22:14:00] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:14:02] INFO | MX Progress | 9,102/47,503 | Success=7,923 | Failed=1,079 | Cached=0 | 219.8 domains/sec | ETA=175s
+[2026-07-13 22:14:02] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:14:04] INFO | MX Progress | 9,600/47,503 | Success=8,360 | Failed=1,140 | Cached=0 | 221.1 domains/sec | ETA=171s
+[2026-07-13 22:14:04] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:14:06] INFO | MX Progress | 10,101/47,503 | Success=8,811 | Failed=1,190 | Cached=0 | 222.1 domains/sec | ETA=168s
+[2026-07-13 22:14:06] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:14:08] INFO | MX Progress | 10,600/47,503 | Success=9,214 | Failed=1,286 | Cached=0 | 223.0 domains/sec | ETA=165s
+[2026-07-13 22:14:08] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:14:10] INFO | MX Progress | 11,100/47,503 | Success=9,663 | Failed=1,337 | Cached=0 | 223.9 domains/sec | ETA=163s
+[2026-07-13 22:14:10] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:14:12] INFO | MX Progress | 11,603/47,503 | Success=10,103 | Failed=1,400 | Cached=0 | 224.5 domains/sec | ETA=160s
+[2026-07-13 22:14:12] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:14:14] INFO | MX Progress | 12,100/47,503 | Success=10,543 | Failed=1,457 | Cached=0 | 225.2 domains/sec | ETA=157s
+[2026-07-13 22:14:14] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:14:16] INFO | MX Progress | 12,602/47,503 | Success=10,993 | Failed=1,509 | Cached=0 | 226.0 domains/sec | ETA=154s
+[2026-07-13 22:14:16] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:14:18] INFO | MX Progress | 13,101/47,503 | Success=11,439 | Failed=1,562 | Cached=0 | 226.6 domains/sec | ETA=152s
+[2026-07-13 22:14:18] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:14:20] INFO | MX Progress | 13,605/47,503 | Success=11,905 | Failed=1,600 | Cached=0 | 227.4 domains/sec | ETA=149s
+[2026-07-13 22:14:21] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:14:22] INFO | MX Progress | 14,100/47,503 | Success=12,356 | Failed=1,644 | Cached=0 | 228.0 domains/sec | ETA=147s
+[2026-07-13 22:14:22] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:14:25] INFO | MX Progress | 14,600/47,503 | Success=12,815 | Failed=1,685 | Cached=0 | 228.1 domains/sec | ETA=144s
+[2026-07-13 22:14:25] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:14:27] INFO | MX Progress | 15,102/47,503 | Success=13,266 | Failed=1,736 | Cached=0 | 228.4 domains/sec | ETA=142s
+[2026-07-13 22:14:27] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:14:29] INFO | MX Progress | 15,600/47,503 | Success=13,729 | Failed=1,771 | Cached=0 | 228.0 domains/sec | ETA=140s
+[2026-07-13 22:14:29] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:14:31] INFO | MX Progress | 16,100/47,503 | Success=14,184 | Failed=1,816 | Cached=0 | 227.9 domains/sec | ETA=138s
+[2026-07-13 22:14:31] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:14:33] INFO | MX Progress | 16,600/47,503 | Success=14,638 | Failed=1,862 | Cached=0 | 227.7 domains/sec | ETA=136s
+[2026-07-13 22:14:33] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:14:36] INFO | MX Progress | 17,100/47,503 | Success=15,098 | Failed=1,902 | Cached=0 | 227.3 domains/sec | ETA=134s
+[2026-07-13 22:14:36] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:14:38] INFO | MX Progress | 17,602/47,503 | Success=15,564 | Failed=1,938 | Cached=0 | 227.0 domains/sec | ETA=132s
+[2026-07-13 22:14:38] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:14:40] INFO | MX Progress | 18,100/47,503 | Success=16,029 | Failed=1,971 | Cached=0 | 227.1 domains/sec | ETA=129s
+[2026-07-13 22:14:40] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:14:43] INFO | MX Progress | 18,600/47,503 | Success=16,500 | Failed=2,000 | Cached=0 | 226.9 domains/sec | ETA=127s
+[2026-07-13 22:14:43] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:14:45] INFO | MX Progress | 19,103/47,503 | Success=16,962 | Failed=2,041 | Cached=0 | 227.0 domains/sec | ETA=125s
+[2026-07-13 22:14:45] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:14:47] INFO | MX Progress | 19,601/47,503 | Success=17,423 | Failed=2,078 | Cached=0 | 227.0 domains/sec | ETA=123s
+[2026-07-13 22:14:47] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:14:49] INFO | MX Progress | 20,100/47,503 | Success=17,878 | Failed=2,122 | Cached=0 | 227.1 domains/sec | ETA=121s
+[2026-07-13 22:14:49] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:14:51] INFO | MX Progress | 20,600/47,503 | Success=18,335 | Failed=2,165 | Cached=0 | 227.1 domains/sec | ETA=118s
+[2026-07-13 22:14:51] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:14:54] INFO | MX Progress | 21,100/47,503 | Success=18,789 | Failed=2,211 | Cached=0 | 226.6 domains/sec | ETA=116s
+[2026-07-13 22:14:54] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:14:56] INFO | MX Progress | 21,604/47,503 | Success=19,266 | Failed=2,238 | Cached=0 | 226.6 domains/sec | ETA=114s
+[2026-07-13 22:14:56] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:14:58] INFO | MX Progress | 22,100/47,503 | Success=19,726 | Failed=2,274 | Cached=0 | 226.4 domains/sec | ETA=112s
+[2026-07-13 22:14:58] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:15:00] INFO | MX Progress | 22,600/47,503 | Success=20,180 | Failed=2,320 | Cached=0 | 226.5 domains/sec | ETA=110s
+[2026-07-13 22:15:00] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:16:19] INFO | ============================================================
+[2026-07-13 22:16:19] INFO | EMAIL INTELLIGENCE ENGINE STARTED
+[2026-07-13 22:16:19] INFO | ============================================================
+[2026-07-13 22:16:19] INFO | CSV Found : input\Data.csv
+[2026-07-13 22:16:19] INFO | Loading CSV...
+[2026-07-13 22:16:19] INFO | Rows : 1058
+[2026-07-13 22:16:19] INFO | Columns : 12
+[2026-07-13 22:16:19] INFO | All Required Columns Found
+[2026-07-13 22:16:19] INFO | Cleaning whitespace...
+[2026-07-13 22:16:19] INFO | Output Columns Added
+[2026-07-13 22:16:19] INFO | CSV Loaded Successfully
+[2026-07-13 22:16:19] INFO | Extracting domains from Website column...
+[2026-07-13 22:16:19] INFO | Domains Extracted : 1058/1058
+[2026-07-13 22:16:19] INFO | Domain Extraction Finished
+[2026-07-13 22:16:19] INFO | MX Checking Started (1,058 unique domains)
+[2026-07-13 22:16:21] INFO | MX Progress | 600/1,058 | Success=459 | Failed=41 | Cached=0 | 478.9 domains/sec | ETA=1s
+[2026-07-13 22:16:21] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:16:22] INFO | MX Progress | 1,058/1,058 | Success=882 | Failed=118 | Cached=0 | 436.0 domains/sec | ETA=0s
+[2026-07-13 22:16:22] ERROR | Unable to save MX cache : dictionary changed size during iteration
+[2026-07-13 22:16:33] INFO | MX Checking Finished
+[2026-07-13 22:16:33] INFO | MX Progress | 1,058/1,058 | Success=931 | Failed=127 | Cached=0 | 79.6 domains/sec | ETA=0s
+[2026-07-13 22:16:33] INFO | MX Checker shutdown complete.
+[2026-07-13 22:16:33] INFO | MX Checking Finished
+[2026-07-13 22:16:33] INFO | ============================================================
+[2026-07-13 22:16:33] INFO | PHASE 1 COMPLETED
+[2026-07-13 22:16:33] INFO | ============================================================
+[2026-07-13 23:29:43] INFO | ============================================================
+[2026-07-13 23:29:43] INFO | EMAIL INTELLIGENCE ENGINE STARTED
+[2026-07-13 23:29:43] INFO | ============================================================
+[2026-07-13 23:29:43] INFO | CSV Found : input\Data.csv
+[2026-07-13 23:29:43] INFO | Loading CSV...
+[2026-07-13 23:29:43] INFO | Rows : 1058
+[2026-07-13 23:29:43] INFO | Columns : 12
+[2026-07-13 23:29:43] INFO | All Required Columns Found
+[2026-07-13 23:29:43] INFO | Cleaning whitespace...
+[2026-07-13 23:29:43] INFO | Output Columns Added
+[2026-07-13 23:29:43] INFO | CSV Loaded Successfully
+[2026-07-13 23:29:43] INFO | Extracting domains from Website column...
+[2026-07-13 23:29:43] INFO | Domains Extracted : 1058/1058
+[2026-07-13 23:29:43] INFO | Domain Extraction Finished
+[2026-07-13 23:29:43] INFO | MX Cache Loaded : 1,058
+[2026-07-14 01:43:15] INFO | ============================================================
+[2026-07-14 01:43:15] INFO | EMAIL INTELLIGENCE ENGINE STARTED
+[2026-07-14 01:43:15] INFO | ============================================================
+[2026-07-14 01:43:15] INFO | CSV Found : input\Data.csv
+[2026-07-14 01:43:15] INFO | Loading CSV...
+[2026-07-14 01:43:15] INFO | Rows : 1058
+[2026-07-14 01:43:15] INFO | Columns : 12
+[2026-07-14 01:43:15] INFO | All Required Columns Found
+[2026-07-14 01:43:15] INFO | Cleaning whitespace...
+[2026-07-14 01:43:15] INFO | Output Columns Added
+[2026-07-14 01:43:15] INFO | CSV Loaded Successfully
+[2026-07-14 01:43:15] INFO | Extracting domains from Website column...
+[2026-07-14 01:43:16] INFO | Domains Extracted : 1058/1058
+[2026-07-14 01:43:16] INFO | Domain Extraction Finished
+[2026-07-14 01:43:16] INFO | MX Cache Loaded : 1,058
+[2026-07-14 02:26:59] INFO | ============================================================
+[2026-07-14 02:26:59] INFO | EMAIL INTELLIGENCE ENGINE STARTED
+[2026-07-14 02:26:59] INFO | ============================================================
+[2026-07-14 02:26:59] INFO | CSV Found : input\Data.csv
+[2026-07-14 02:26:59] INFO | Loading CSV...
+[2026-07-14 02:26:59] INFO | Rows : 1058
+[2026-07-14 02:26:59] INFO | Columns : 12
+[2026-07-14 02:26:59] INFO | All Required Columns Found
+[2026-07-14 02:26:59] INFO | Cleaning whitespace...
+[2026-07-14 02:26:59] INFO | Output Columns Added
+[2026-07-14 02:26:59] INFO | CSV Loaded Successfully
+[2026-07-14 02:26:59] INFO | Extracting domains from Website column...
+[2026-07-14 02:26:59] INFO | Domains Extracted : 1058/1058
+[2026-07-14 02:26:59] INFO | Domain Extraction Finished
+[2026-07-14 02:26:59] INFO | MX Cache Loaded : 1,058
+[2026-07-14 02:26:59] INFO | MX Checking Started (1,058 unique domains)
+[2026-07-14 02:26:59] INFO | MX Progress | 1,030/1,058 | Success=906 | Failed=124 | Cached=1,030 | 1030.0 domains/sec | ETA=0s
+[2026-07-14 02:26:59] INFO | MX Cache Saved : 1,058
+[2026-07-14 02:26:59] INFO | MX Progress | 1,058/1,058 | Success=931 | Failed=127 | Cached=1,058 | 1058.0 domains/sec | ETA=0s
+[2026-07-14 02:26:59] INFO | MX Cache Saved : 1,058
+[2026-07-14 02:27:00] INFO | MX Cache Saved : 1,058
+[2026-07-14 02:27:00] INFO | MX Checking Finished
+[2026-07-14 02:27:00] INFO | MX Progress | 1,058/1,058 | Success=931 | Failed=127 | Cached=1,058 | 1058.0 domains/sec | ETA=0s
+[2026-07-14 02:27:00] INFO | MX Cache Saved : 1,058
+[2026-07-14 02:27:00] INFO | MX Checker shutdown complete.
+[2026-07-14 02:27:00] INFO | MX Checking Finished
+[2026-07-14 02:27:00] INFO | ============================================================
+[2026-07-14 02:27:00] INFO | PHASE 1 COMPLETED
+[2026-07-14 02:27:00] INFO | ============================================================
